@@ -1,1 +1,1 @@
-# Emote_Bro
+# Emote_Bro | 😀 😃 😄 😁 😆 😂 🤣 🙂 😊
